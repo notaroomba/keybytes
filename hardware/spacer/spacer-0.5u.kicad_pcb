@@ -134,7 +134,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
 		(uuid "08d0e6a1-f201-4502-b297-ccc82798fed9")
-		(at 161.55 81.27 -90)
+		(at 161.15 81.27 -90)
 		(descr "SMD pad as test Point, diameter 1.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP26"
@@ -232,7 +232,7 @@
 		)
 		(pad "1" smd circle
 			(at 0 0 270)
-			(size 1 1)
+			(size 1.6 1.6)
 			(layers "B.Cu" "B.Mask")
 			(net "SPX")
 			(pinfunction "1_1")
@@ -244,7 +244,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
 		(uuid "1c4d1bb1-e39c-4499-b69e-75f375e23641")
-		(at 173.275 74.14 90)
+		(at 173.675 74.14 90)
 		(descr "SMD pad as test Point, diameter 1.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP20"
@@ -342,7 +342,7 @@
 		)
 		(pad "1" smd circle
 			(at 0 0 90)
-			(size 1 1)
+			(size 1.6 1.6)
 			(layers "B.Cu" "B.Mask")
 			(net "SPY")
 			(pinfunction "1_1")
@@ -354,7 +354,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
 		(uuid "28f0dac0-431f-4cd1-bba0-be1f6f3f930a")
-		(at 168.6025 88.7)
+		(at 168.6025 89.1)
 		(descr "SMD pad as test Point, diameter 1.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP11"
@@ -452,7 +452,7 @@
 		)
 		(pad "1" smd circle
 			(at 0 0)
-			(size 1 1)
+			(size 1.6 1.6)
 			(layers "B.Cu" "B.Mask")
 			(net "SPY")
 			(pinfunction "1_1")
@@ -464,7 +464,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
 		(uuid "378e1604-e261-42fd-ab3d-07bcc10b4ce4")
-		(at 173.275 71.76 90)
+		(at 173.675 71.76 90)
 		(descr "SMD pad as test Point, diameter 1.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP21"
@@ -562,7 +562,7 @@
 		)
 		(pad "1" smd circle
 			(at 0 0 90)
-			(size 1 1)
+			(size 1.6 1.6)
 			(layers "B.Cu" "B.Mask")
 			(net "SPX")
 			(pinfunction "1_1")
@@ -574,7 +574,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
 		(uuid "4cb78ca2-7c90-4be6-a87d-b71ea689884c")
-		(at 161.55 76.51 -90)
+		(at 161.15 76.51 -90)
 		(descr "SMD pad as test Point, diameter 1.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP28"
@@ -672,7 +672,7 @@
 		)
 		(pad "1" smd circle
 			(at 0 0 270)
-			(size 1 1)
+			(size 1.6 1.6)
 			(layers "B.Cu" "B.Mask")
 			(net "SPX")
 			(pinfunction "1_1")
@@ -684,7 +684,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
 		(uuid "59a37211-57f3-4672-9a59-320558f1d878")
-		(at 166.2225 88.7)
+		(at 166.2225 89.1)
 		(descr "SMD pad as test Point, diameter 1.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP16"
@@ -782,7 +782,7 @@
 		)
 		(pad "1" smd circle
 			(at 0 0)
-			(size 1 1)
+			(size 1.6 1.6)
 			(layers "B.Cu" "B.Mask")
 			(net "SPX")
 			(pinfunction "1_1")
@@ -794,7 +794,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
 		(uuid "5d2ae46e-d2eb-433c-9304-6aff6b52686a")
-		(at 173.275 78.9 90)
+		(at 173.675 78.9 90)
 		(descr "SMD pad as test Point, diameter 1.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP22"
@@ -892,7 +892,7 @@
 		)
 		(pad "1" smd circle
 			(at 0 0 90)
-			(size 1 1)
+			(size 1.6 1.6)
 			(layers "B.Cu" "B.Mask")
 			(net "SPY")
 			(pinfunction "1_1")
@@ -904,7 +904,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
 		(uuid "5e6dfea8-5184-4975-87f7-09ec570650f3")
-		(at 161.55 78.89 -90)
+		(at 161.15 78.89 -90)
 		(descr "SMD pad as test Point, diameter 1.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP23"
@@ -1002,7 +1002,7 @@
 		)
 		(pad "1" smd circle
 			(at 0 0 270)
-			(size 1 1)
+			(size 1.6 1.6)
 			(layers "B.Cu" "B.Mask")
 			(net "SPY")
 			(pinfunction "1_1")
@@ -1014,7 +1014,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
 		(uuid "768471ac-0199-47b7-a26d-41e3b76cfc98")
-		(at 161.55 71.75 -90)
+		(at 161.15 71.75 -90)
 		(descr "SMD pad as test Point, diameter 1.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP24"
@@ -1112,7 +1112,7 @@
 		)
 		(pad "1" smd circle
 			(at 0 0 270)
-			(size 1 1)
+			(size 1.6 1.6)
 			(layers "B.Cu" "B.Mask")
 			(net "SPX")
 			(pinfunction "1_1")
@@ -1124,7 +1124,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
 		(uuid "87c44534-3081-4fdf-9e04-e3a1d5dd3561")
-		(at 173.275 83.66 90)
+		(at 173.675 83.66 90)
 		(descr "SMD pad as test Point, diameter 1.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP18"
@@ -1222,7 +1222,7 @@
 		)
 		(pad "1" smd circle
 			(at 0 0 90)
-			(size 1 1)
+			(size 1.6 1.6)
 			(layers "B.Cu" "B.Mask")
 			(net "SPY")
 			(pinfunction "1_1")
@@ -1234,7 +1234,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
 		(uuid "9e6b9f1f-c29b-4129-95dd-6e6d67d020e2")
-		(at 173.275 76.52 90)
+		(at 173.675 76.52 90)
 		(descr "SMD pad as test Point, diameter 1.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP17"
@@ -1332,7 +1332,7 @@
 		)
 		(pad "1" smd circle
 			(at 0 0 90)
-			(size 1 1)
+			(size 1.6 1.6)
 			(layers "B.Cu" "B.Mask")
 			(net "SPX")
 			(pinfunction "1_1")
@@ -1344,7 +1344,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
 		(uuid "a2e06043-22a6-4d57-8593-f087e6235fb1")
-		(at 173.275 81.28 90)
+		(at 173.675 81.28 90)
 		(descr "SMD pad as test Point, diameter 1.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP19"
@@ -1442,7 +1442,7 @@
 		)
 		(pad "1" smd circle
 			(at 0 0 90)
-			(size 1 1)
+			(size 1.6 1.6)
 			(layers "B.Cu" "B.Mask")
 			(net "SPX")
 			(pinfunction "1_1")
@@ -1454,7 +1454,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
 		(uuid "e05e2d2b-1bd4-46d6-b4ac-0880f3f11197")
-		(at 168.6025 66.7 180)
+		(at 168.6025 66.3 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP10"
@@ -1552,7 +1552,7 @@
 		)
 		(pad "1" smd circle
 			(at 0 0 180)
-			(size 1 1)
+			(size 1.6 1.6)
 			(layers "B.Cu" "B.Mask")
 			(net "SPY")
 			(pinfunction "1_1")
@@ -1564,7 +1564,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
 		(uuid "e4893077-2bfa-4654-a5af-c553115646e8")
-		(at 161.55 74.13 -90)
+		(at 161.15 74.13 -90)
 		(descr "SMD pad as test Point, diameter 1.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP25"
@@ -1662,7 +1662,7 @@
 		)
 		(pad "1" smd circle
 			(at 0 0 270)
-			(size 1 1)
+			(size 1.6 1.6)
 			(layers "B.Cu" "B.Mask")
 			(net "SPY")
 			(pinfunction "1_1")
@@ -1674,7 +1674,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
 		(uuid "e88d2e8d-9e6e-4c10-89a1-497cd0772fcb")
-		(at 166.2225 66.7 180)
+		(at 166.2225 66.3 180)
 		(descr "SMD pad as test Point, diameter 1.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP5"
@@ -1772,7 +1772,7 @@
 		)
 		(pad "1" smd circle
 			(at 0 0 180)
-			(size 1 1)
+			(size 1.6 1.6)
 			(layers "B.Cu" "B.Mask")
 			(net "SPX")
 			(pinfunction "1_1")
@@ -1784,7 +1784,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "B.Cu")
 		(uuid "f85bf617-d469-4447-a16d-bc50cc04b210")
-		(at 161.55 83.65 -90)
+		(at 161.15 83.65 -90)
 		(descr "SMD pad as test Point, diameter 1.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP27"
@@ -1882,7 +1882,7 @@
 		)
 		(pad "1" smd circle
 			(at 0 0 270)
-			(size 1 1)
+			(size 1.6 1.6)
 			(layers "B.Cu" "B.Mask")
 			(net "SPY")
 			(pinfunction "1_1")
@@ -1958,7 +1958,7 @@
 		(uuid "0981bea8-5441-4880-ac06-5416a2f36772")
 	)
 	(gr_line
-		(start 160.15 70.3)
+		(start 160.05 70.3)
 		(end 165.15 70.3)
 		(stroke
 			(width 0.05)
@@ -1968,8 +1968,8 @@
 		(uuid "9c2d3794-57b8-4653-abbb-6ce31faae37b")
 	)
 	(gr_line
-		(start 160.15 85.1)
-		(end 160.15 70.3)
+		(start 160.05 85.1)
+		(end 160.05 70.3)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -1978,8 +1978,8 @@
 		(uuid "20f8c302-cdb5-4d1a-9f91-77260eda9d03")
 	)
 	(gr_line
-		(start 165.15 65.3)
-		(end 169.674999 65.3)
+		(start 165.15 65.2)
+		(end 169.675 65.2)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -1989,7 +1989,7 @@
 	)
 	(gr_line
 		(start 165.15 70.3)
-		(end 165.15 65.3)
+		(end 165.15 65.2)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -1999,7 +1999,7 @@
 	)
 	(gr_line
 		(start 165.15 85.1)
-		(end 160.15 85.1)
+		(end 160.05 85.1)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -2008,7 +2008,7 @@
 		(uuid "fcf68717-317e-40a9-8f8a-c4e2b9561155")
 	)
 	(gr_line
-		(start 165.15 90.1)
+		(start 165.15 90.2)
 		(end 165.15 85.1)
 		(stroke
 			(width 0.05)
@@ -2029,7 +2029,7 @@
 		(uuid "22a2b28e-0747-468e-b44d-bdb7f97227db")
 	)
 	(gr_line
-		(start 169.674999 65.3)
+		(start 169.675 65.2)
 		(end 169.674999 70.3)
 		(stroke
 			(width 0.05)
@@ -2040,7 +2040,7 @@
 	)
 	(gr_line
 		(start 169.674999 70.3)
-		(end 174.674999 70.3)
+		(end 174.775 70.3)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -2050,7 +2050,7 @@
 	)
 	(gr_line
 		(start 169.674999 85.1)
-		(end 169.674999 90.1)
+		(end 169.675 90.2)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -2059,8 +2059,8 @@
 		(uuid "bc561b88-4c52-4f35-9f46-8cfc25d6cd69")
 	)
 	(gr_line
-		(start 169.674999 90.1)
-		(end 165.15 90.1)
+		(start 169.675 90.2)
+		(end 165.15 90.2)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -2069,8 +2069,8 @@
 		(uuid "498f106d-112f-42cd-ba22-d361081e7fc1")
 	)
 	(gr_line
-		(start 174.674999 70.3)
-		(end 174.674999 85.1)
+		(start 174.775 70.3)
+		(end 174.775 85.1)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -2079,7 +2079,7 @@
 		(uuid "1f762d87-d81f-407e-81da-c45deaa810d2")
 	)
 	(gr_line
-		(start 174.674999 85.1)
+		(start 174.775 85.1)
 		(end 169.674999 85.1)
 		(stroke
 			(width 0.05)
