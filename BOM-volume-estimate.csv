@@ -1,0 +1,8 @@
+Keys,Parts + build per key (low-high),Parts + build total,Shipping + duty,Tooling + fixtures,All-in total,All-in per key,Notes
+100,$8.00-11.00,950,330,150,1430,14.30,Resin-printed cases; flex fixture
+1000,$5.15-8.20,6700,2000,1150,9850,9.85,Resin-printed cases; flash/test fixture and magnet jigs
+5000,$3.90-6.00,24750,4950,7500,37200,7.44,Aluminium case mold ~$6k
+10000,$3.40-5.30,43500,6500,8000,58000,5.80,Aluminium case mold ~$6k
+50000,$2.60-4.00,155000,23250,23000,201250,4.03,Steel multi-cavity case mold ~$20k
+100000,$2.05-3.25,265000,31800,30000,326800,3.27,Steel multi-cavity case mold ~$25k
+Note,,,,,,,"Guesstimate, not quotes. Plain Keybit, no switch. Excludes Keyword, switches, FCC/CE and Bluetooth SIG."
