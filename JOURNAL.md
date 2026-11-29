@@ -4,6 +4,8 @@
 
 # 11/29/2026 2 pm - printed cases and onshape stuff
 
+_Time spent: 5h_
+
 the new cases came off the printer!! these are the 19.05mm ones with the 2x2 magnets in the walls. one of them has a flex keybit dropped in (you can see the copper on the bottom) and the other 3 are empty so you can see the mill-max and switch holes in the floor
 
 ![image](assets/journal/v2/case_prints_flex.jpg)
@@ -53,6 +55,8 @@ after that i measured the folded flex models against the cases and found some st
 
 # 11/29/2026 4 am - getting it ready for the black friday order
 
+_Time spent: 6h_
+
 i want to order everything during the black friday sale so i went through all 3 boards one more time. the magnet pad reroute is done, schematic and pcb match on all of them and theres nothing unrouted. the only drc errors left are from the mill-max footprint (the pad is the same size as the drill so it has no ring) and its been like that the whole time so i left it
 
 i also checked if anything could backfeed. on the keybit sides the p fet for a pad only turns on when the other pad is low and the n fet only when its high, so a flipped key or a key getting power from both sides cant latch a short. on the keyword the fpf2195 blocks the power path from pushing back into the battery and the bq25185 blocks the battery from going back out the usb so its fine
@@ -90,6 +94,8 @@ OIo then put several keys together and the stagger actually works! (the onlyu th
 ![alt text](assets/journal/v2/case-print-4.png)
 
 # 11/15-22/2026 - 2x2 magnets and bigger pads
+
+_Time spent: 8h_
 
 the 1x2 magnets were wayyy too weak to hold anything so i switched to 2x2mm round ones. the problem is that 2mm magnets on the 2.38mm grid only leave 0.38mm between them so theres no way to print a wall between them. instead each side has one long slot with all 6 magnets in it and thin 0.38mm pet shims between them, and since they alternate poles they clamp the shims in by themselves. i also made the case 19.05mm wide so its flush with the next key and the magnets sit flush with the wall. this keeps all the quarter staggers (0/25/50/75%) working
 
