@@ -1,7 +1,7 @@
 M48
-; DRILL file KiCad 10.0.5 date 2026-11-29T04:38:53
+; DRILL file KiCad 10.0.5 date 2026-11-29T04:47:03
 ; FORMAT={-:-/ absolute / metric / decimal}
-; #@! TF.CreationDate,2026-11-29T04:38:53-05:00
+; #@! TF.CreationDate,2026-11-29T04:47:03-05:00
 ; #@! TF.GenerationSoftware,Kicad,Pcbnew,10.0.5
 ; #@! TF.FileFunction,Plated,1,2,PTH
 FMAT,2
@@ -93,9 +93,9 @@ X8.107Y-30.524
 X8.107Y-58.791
 X8.235Y-14.005
 X8.235Y-42.271
+X8.525Y-74.183
 X8.58Y-21.33
 X8.58Y-49.597
-X8.625Y-74.008
 X8.638Y-18.639
 X8.638Y-46.906
 X8.8Y-13.737
