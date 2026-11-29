@@ -27,6 +27,8 @@ A truly modular keyboard with rearrangeable keys, magnetic cases and Bluetooth!
   <a href="#license">License</a>
 </p>
 
+<img src="assets/keybytes.jpg" alt="Keybytes" width="800"/>
+
 <p align="center">
   <img src="assets/journal/v2/keybit_snap.gif" alt="Keybits snapping together"/>
   <br>
