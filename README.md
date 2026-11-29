@@ -34,7 +34,7 @@ A truly modular keyboard with rearrangeable keys, magnetic cases and Bluetooth!
 </p>
 
 <p align="center">
-  <img src="assets/journal/v2/keybit_snap.gif" alt="Keybits snapping together"/>
+  <img src="assets/journal/v2/keybit_snap_v2.gif" alt="Keybits snapping together"/>
   <br>
   <i>(v2 preview)</i>
 </p>
