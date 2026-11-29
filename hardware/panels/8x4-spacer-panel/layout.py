@@ -1,4 +1,4 @@
-# KiKit layout plugin: 8 x 4, the 8x3 order plus a top row of 1u spacers (230.0 mm board area, JLC rails make it 240).
+# KiKit layout plugin: 8 x 4, the 8x3 order plus a top row of spacers, 3x 1u, 3x 0.75u, 2x 0.5u (230.0 mm board area, JLC rails make it 240).
 # Keyword sits at the left end of the bottom row so its USB-C faces out.
 from kikit.plugin import LayoutPlugin, TabsPlugin
 from kikit.units import mm
@@ -7,13 +7,16 @@ from kikit.panelize import Origin
 from shapely.geometry import LineString, box
 
 H, P, KW = "src/keybit-hall.kicad_pcb", "src/keybit/keybit.kicad_pcb", "src/keyword/keyword.kicad_pcb"
-N_COLS, N_ROWS, N_SPACERS, N_HALL = 8, 4, 8, 2   # 8 x 4: 8 spacers (top row) + 21 plain + 2 hall + 1 keyword
+N_COLS, N_ROWS, N_SPACERS, N_HALL = 8, 3, 0, 2   # spacer row on top + 21 plain + 2 hall + 1 keyword
 S = "src/spacer/spacer-1u.kicad_pcb"
+S75, S50 = "src/spacer/spacer-0.75u.kicad_pcb", "src/spacer/spacer-0.5u.kicad_pcb"
+SPACER_ROW = [S] * 3 + [S75] * 3 + [S50] * 2   # one per column, centred on it so each gets a tab to the keybit below
+CELL_W = {S75: 5.1375 * mm, S50: 10.275 * mm}   # how much narrower than a 25.05 mm cell
 # top row(s) start with the spacers, bottom row = keyword (USB-C at the bottom edge) + hall, rest plain
 _cells = [S] * N_SPACERS + [P] * (N_COLS * (N_ROWS - 1) - N_SPACERS)
-ROWS = [_cells[i:i + N_COLS] for i in range(0, len(_cells), N_COLS)] + [[KW] + [H] * N_HALL + [P] * (N_COLS - 1 - N_HALL)]
+ROWS = [SPACER_ROW] + [_cells[i:i + N_COLS] for i in range(0, len(_cells), N_COLS)] + [[KW] + [H] * N_HALL + [P] * (N_COLS - 1 - N_HALL)]
 # every board gets its own ref prefix (KW_, KB1_, KB2_, KH1_ ...) so JLC sees unique designators; fab.py maps them back
-PREFIX = {KW: "KW", P: "KB", H: "KH", S: "SP"}  # SP_ spacers have no parts
+PREFIX = {KW: "KW", P: "KB", H: "KH", S: "SPA", S75: "SPB", S50: "SPC"}  # spacers have no parts
 TAB_W = 1 * mm
 MIN_CLEAR = 0.08 * mm   # tab edge to edge-pad edge (keybit centre tab has 0.19)
 
@@ -28,13 +31,13 @@ class Layout(LayoutPlugin):
                 count[f] = count.get(f, 0) + 1
                 pre = PREFIX[f] + ("" if f == KW else str(count[f])) + "_"
                 # 3 mm tolerance keeps the keyword USB-C (overhangs south edge by ~2 mm)
-                bb = panel.appendBoard(f, VECTOR2I(x, y), origin=Origin.TopLeft,
+                bb = panel.appendBoard(f, VECTOR2I(int(x + CELL_W.get(f, 0) / 2), int(y)), origin=Origin.TopLeft,
                                        tolerance=3 * mm, netRenamer=net,
                                        refRenamer=lambda n, o, pre=pre: pre + o,
                                        bakeRef=True,  # silkscreen keeps R1, not KB1_R1
                                        inheritDrc=first and f in (H, P))  # .kicad_dru files are identical
                 first = first and f not in (H, P)
-                x += bb.GetWidth() + self.hspace
+                x += bb.GetWidth() + int(CELL_W.get(f, 0)) + self.hspace
                 h = max(h, bb.GetHeight())
             y += h + self.vspace
         return panel.substrates

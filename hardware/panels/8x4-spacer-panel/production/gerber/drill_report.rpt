@@ -1,5 +1,5 @@
 Drill report for 8x4-spacer-panel.kicad_pcb
-Created on 2026-11-29T17:27:41
+Created on 2026-11-29T17:34:01
 
 Copper Layer Stackup:
     =============================================================
@@ -10,11 +10,11 @@ Copper Layer Stackup:
 Drill file '8x4-spacer-panel-PTH.drl' contains
     plated through holes:
     =============================================================
-    T1  0.300mm  0.0118"  (2720 holes))
+    T1  0.300mm  0.0118"  (2650 holes))
     T2  0.600mm  0.0236"  (4 holes)  (with 4 slots)
     T3  1.550mm  0.0610"  (42 holes))
 
-    Total plated holes count 2766
+    Total plated holes count 2696
 
 
 Drill file '8x4-spacer-panel-NPTH.drl' contains
