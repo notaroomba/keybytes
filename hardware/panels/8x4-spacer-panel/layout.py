@@ -34,7 +34,7 @@ class Layout(LayoutPlugin):
                 bb = panel.appendBoard(f, VECTOR2I(int(x + CELL_W.get(f, 0) / 2), int(y)), origin=Origin.TopLeft,
                                        tolerance=3 * mm, netRenamer=net,
                                        refRenamer=lambda n, o, pre=pre: pre + o,
-                                       bakeRef=True,  # silkscreen keeps R1, not KB1_R1
+                                       bakeRef=False,  # refs stay hidden like on the boards (baking printed every ref on the silk)
                                        inheritDrc=first and f in (H, P))  # .kicad_dru files are identical
                 first = first and f not in (H, P)
                 x += bb.GetWidth() + int(CELL_W.get(f, 0)) + self.hspace
