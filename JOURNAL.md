@@ -466,7 +466,7 @@ i also changed the keyword to white solder mask with black silkscreen on both si
 
 and then i put it all together and it FINALLY works!!! here is a picture of it
 
-![image](assets/keybytes.jpg)
+![image](assets/journal/v1/keybytes_v1_photo.jpg)
 
 and here is the demo
 
