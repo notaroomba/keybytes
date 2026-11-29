@@ -6,13 +6,13 @@
 
 So I've bene on and off with tihs project recently due to midterns adn stuff but I recently made a case in onshape by "emulating" the flex pcb as sheet metal in order to bend it and yea.
 
-![alt text](image-3.png)
-![alt text](image-2.png)
-![alt text](image-1.png)
+![alt text](assets/journal/v2/case-print-3.png)
+![alt text](assets/journal/v2/case-print-2.png)
+![alt text](assets/journal/v2/case-print-1.png)
 
 OIo then put several keys together and the stagger actually works! (the onlyu thing is that the magnets have to be flish with the case but we ball)
 
-![alt text](image-4.png)
+![alt text](assets/journal/v2/case-print-4.png)
 
 # 11/12/2026 - finishing the keyword, cleanup and how much this all costs
 
