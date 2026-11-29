@@ -1,0 +1,23 @@
+Drill report for 4x5-panel.kicad_pcb
+Created on 2026-11-29T04:39:03
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file '4x5-panel-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (2000 holes))
+    T2  1.550mm  0.0610"  (40 holes))
+
+    Total plated holes count 2040
+
+
+Drill file '4x5-panel-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+
+    Total unplated holes count 0

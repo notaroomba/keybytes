@@ -12,26 +12,26 @@ S = "src/spacer/spacer-1u.kicad_pcb"
 # top row(s) start with the spacers, bottom row = keyword (USB-C at the bottom edge) + hall, rest plain
 _cells = [S] * N_SPACERS + [P] * (N_COLS * (N_ROWS - 1) - N_SPACERS)
 ROWS = [_cells[i:i + N_COLS] for i in range(0, len(_cells), N_COLS)] + [[KW] + [H] * N_HALL + [P] * (N_COLS - 1 - N_HALL)]
-KW_PREFIX = "KW_"
-KB_PREFIX = "KB_"  # plain keybit refs collide with hall refs too
+# every board gets its own ref prefix (KW_, KB1_, KB2_, KH1_ ...) so JLC sees unique designators; fab.py maps them back
+PREFIX = {KW: "KW", P: "KB", H: "KH"}
 TAB_W = 1 * mm
 MIN_CLEAR = 0.08 * mm   # tab edge to edge-pad edge (keybit centre tab has 0.19)
 
 class Layout(LayoutPlugin):
     def buildLayout(self, panel, inputFile, sourceArea):
         net = lambda n, o: self.netPattern.format(n=n, orig=o)
-        ref = lambda n, o: self.refPattern.format(n=n, orig=o)
-        kwRef = lambda n, o: KW_PREFIX + o  # keyword refs collide with hall refs; fab.py maps them back
-        kbRef = lambda n, o: KB_PREFIX + o
+        count = {}
         y, first = 0, True
         for row in ROWS:
             x, h = 0, 0
             for f in row:
+                count[f] = count.get(f, 0) + 1
+                pre = PREFIX[f] + ("" if f == KW else str(count[f])) + "_"
                 # 3 mm tolerance keeps the keyword USB-C (overhangs south edge by ~2 mm)
                 bb = panel.appendBoard(f, VECTOR2I(x, y), origin=Origin.TopLeft,
                                        tolerance=3 * mm, netRenamer=net,
-                                       refRenamer=kwRef if f == KW else kbRef if f == P else ref,
-                                       bakeRef=f in (KW, P),  # silkscreen keeps R1, not KW_R1
+                                       refRenamer=lambda n, o, pre=pre: pre + o,
+                                       bakeRef=True,  # silkscreen keeps R1, not KB1_R1
                                        inheritDrc=first and f in (H, P))  # .kicad_dru files are identical
                 first = first and f not in (H, P)
                 x += bb.GetWidth() + self.hspace

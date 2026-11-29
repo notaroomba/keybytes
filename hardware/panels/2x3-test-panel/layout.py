@@ -11,26 +11,26 @@ H, P, KW = "src/keybit-hall.kicad_pcb", "src/keybit/keybit.kicad_pcb", "src/keyw
 ROWS = [[P, P], [P, P], [KW, H]]
 PANEL_W = 69.0 * mm
 GAP = 4.514286 * mm  # strip to board gap, same as hspace
-KW_PREFIX = "KW_"
-KB_PREFIX = "KB_"  # plain keybit refs collide with hall refs too
+# every board gets its own ref prefix (KW_, KB1_, KB2_, KH1_ ...) so JLC sees unique designators; fab.py maps them back
+PREFIX = {KW: "KW", P: "KB", H: "KH"}
 TAB_W = 1 * mm
 MIN_CLEAR = 0.08 * mm   # tab edge to edge-pad edge (keybit centre tab has 0.19)
 
 class Layout(LayoutPlugin):
     def buildLayout(self, panel, inputFile, sourceArea):
         net = lambda n, o: self.netPattern.format(n=n, orig=o)
-        ref = lambda n, o: self.refPattern.format(n=n, orig=o)
-        kwRef = lambda n, o: KW_PREFIX + o  # keyword refs collide with hall refs; fab.py maps them back
-        kbRef = lambda n, o: KB_PREFIX + o
+        count = {}
         y, first = 0, True
         for row in ROWS:
             x, h = 0, 0
             for f in row:
+                count[f] = count.get(f, 0) + 1
+                pre = PREFIX[f] + ("" if f == KW else str(count[f])) + "_"
                 # 3 mm tolerance keeps the keyword USB-C (overhangs south edge by ~2 mm)
                 bb = panel.appendBoard(f, VECTOR2I(x, y), origin=Origin.TopLeft,
                                        tolerance=3 * mm, netRenamer=net,
-                                       refRenamer=kwRef if f == KW else kbRef if f == P else ref,
-                                       bakeRef=f in (KW, P),  # silkscreen keeps R1, not KW_R1
+                                       refRenamer=lambda n, o, pre=pre: pre + o,
+                                       bakeRef=True,  # silkscreen keeps R1, not KB1_R1
                                        inheritDrc=first and f in (H, P))  # .kicad_dru files are identical
                 first = first and f not in (H, P)
                 x += bb.GetWidth() + self.hspace

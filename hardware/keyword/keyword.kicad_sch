@@ -13222,7 +13222,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C25905"
+		(property "LCSC Part" "C25741"
 			(at 328.93 222.758 0)
 			(hide yes)
 			(show_name no)
@@ -22030,7 +22030,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "690R"
+		(property "Value" "680R"
 			(at 340.106 240.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22074,7 +22074,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C25774"
+		(property "LCSC Part" "C25130"
 			(at 341.63 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -22096,7 +22096,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF3003TCE"
+		(property "MPN" "0402WGF6800TCE"
 			(at 341.63 238.76 0)
 			(hide yes)
 			(show_name no)

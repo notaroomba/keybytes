@@ -1,5 +1,5 @@
 Drill report for 8x3-panel.kicad_pcb
-Created on 2026-11-12T18:44:26
+Created on 2026-11-29T04:38:53
 
 Copper Layer Stackup:
     =============================================================
@@ -10,11 +10,11 @@ Copper Layer Stackup:
 Drill file '8x3-panel-PTH.drl' contains
     plated through holes:
     =============================================================
-    T1  0.300mm  0.0118"  (1941 holes))
+    T1  0.300mm  0.0118"  (2448 holes))
     T2  0.600mm  0.0236"  (4 holes)  (with 4 slots)
     T3  1.550mm  0.0610"  (42 holes))
 
-    Total plated holes count 1987
+    Total plated holes count 2494
 
 
 Drill file '8x3-panel-NPTH.drl' contains

@@ -90,6 +90,8 @@ A single key on a cross shaped 2 layer flex PCB with a CH592F in the middle, a W
 
 <img src="assets/readme/keybit-layout.png" alt="Keybit Layout" width="800"/>
 
+<img src="assets/readme/keybit-hall-layout.png" alt="Keybit Hall Layout" width="800"/>
+
 **3D View:**
 
 <img src="assets/readme/keybit-3d-angle.png" alt="Keybit 3D View" width="800"/>
@@ -114,13 +116,14 @@ The main board that the keybits connect to. It is now one flex board with a CH59
 
 ### Manufacturing
 
-Everything is panelized for JLC flex PCBA. The files are in [`production/panels`](production/panels): `8x3-panel` is the full order, `2x3-test-panel` is a smaller test order and `spacer-panel` is the bare flex spacers.
+Everything is panelized for JLC flex PCBA with [KiKit](https://github.com/yaqwsx/KiKit). The files are in [`production/panels`](production/panels): `8x3-panel` is the full order (21 keybits, 2 hall keybits and a keyword), `4x5-panel` is 20 plain keybits, `2x3-test-panel` is a smaller test order and `spacer-panel` is the bare flex spacers. JLC flex can't do v-cuts or mouse bites so the boards are held by small tabs that get laser cut.
 
 ## Credits
 
 This project uses:
 
 - [KiCad](https://www.kicad.org/)
+- [KiKit](https://github.com/yaqwsx/KiKit) for panelization
 - [OnShape](https://www.onshape.com/) for case design
 - [Blender](https://www.blender.org/) for 3D renders
 - [ch32fun](https://github.com/cnlohr/ch32fun) and the WCH SDK for the CH592F

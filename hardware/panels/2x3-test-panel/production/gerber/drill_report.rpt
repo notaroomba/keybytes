@@ -1,5 +1,5 @@
 Drill report for 2x3-test-panel.kicad_pcb
-Created on 2026-11-12T18:44:44
+Created on 2026-11-29T04:38:48
 
 Copper Layer Stackup:
     =============================================================
@@ -10,11 +10,11 @@ Copper Layer Stackup:
 Drill file '2x3-test-panel-PTH.drl' contains
     plated through holes:
     =============================================================
-    T1  0.300mm  0.0118"  (496 holes))
+    T1  0.300mm  0.0118"  (622 holes))
     T2  0.600mm  0.0236"  (4 holes)  (with 4 slots)
     T3  1.550mm  0.0610"  (8 holes))
 
-    Total plated holes count 508
+    Total plated holes count 634
 
 
 Drill file '2x3-test-panel-NPTH.drl' contains
