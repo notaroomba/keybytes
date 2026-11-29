@@ -48,7 +48,7 @@ https://github.com/user-attachments/assets/b6abd347-b68b-40f1-8e2d-c50744b8104e
 - **Rearrangeable layout** where every key is its own 1u PCB
 - **CH592F** RISC-V microcontroller with BLE and USB on every key
 - **Cross shaped 2 layer flex PCB** that folds up into the case, with FR4 stiffeners
-- **Magnet contacts** on all 4 sides, 6 per side (1x2mm N52) on a 2.38mm grid
+- **Magnet contacts** on all 4 sides, 6 per side (2x2mm N55) on a 2.38mm grid
 - **Any rotation** and 0/25/50/75% stagger between keys
 - **Polarity independent** sides, a small FET bridge on each side sorts out VBUS and GND
 - **WS2812 RGB LED** on every key
