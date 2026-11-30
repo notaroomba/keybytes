@@ -24,7 +24,7 @@ since theres no switch or keycap on a spacer the top was just open and you could
 
 i made the cases match the flex so the magnets sit flush with the walls, which means the 0.75u case is 13.91mm wide and the 0.5u is 8.78mm. thats a bit less than a real 0.75u (14.29mm) and 0.5u (9.53mm) bc the flexes were shrunk using a 20.55mm pitch instead of 19.05mm. doesnt matter for a single row but i need to look at it before stacking rows around a spacer
 
-# 11/29/2026 2 pm - printed cases and onshape stuff
+# 11/23/2026 2 pm - printed cases and onshape stuff
 
 _Time spent: 5h_
 
