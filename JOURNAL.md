@@ -129,6 +129,8 @@ the catch is that 2mm magnets are wider than half the pitch so when you slide a 
 
 since the magnets are 2mm now i made all the magnet pads bigger (1.0 -> 1.6mm) on every board so theres more area for the epoxy. then i moved the pad rows up the flap so the magnet is centered on the pad. i wanted to make the flaps even taller but the bottom of the cherry mx flange is 5.11mm above the stiffener and it sits right over all 4 flaps, so 5.1mm from the fold to the tip is the max. the pads ended up 4.0mm from the fold
 
+![image](assets/journal/v2/keybit_magnet_pads_1.6.png)
+
 bigger pads meant the A bus (the side power line) was going straight through the B pads so i had to reroute all the flaps. i fixed the keybit and keyword myself and then copied the keybit flap routing over to the hall keybit since the flaps are the same. there were 2 tiny gaps in my routing (a track piece got deleted on the north and east flaps) that i caught when copying it over
 
 # 11/12/2026 - finishing the keyword, cleanup and how much this all costs
@@ -378,6 +380,8 @@ still need to move the parts and the trace along the fold away from the bend and
 _Time spent: 1h_
 
 okay so this is fine and all but taking a look at the state of the project, i think that i shouldn't waste too much time fleshing out this first version anymore as i know how to improve it and have tested everything there is to test (well maybe except battery charging but i'll do that rn). i want to make this significantly cheaper so that others can actually use this, one of those ways would be to use CH592D and make a 1u controller board instead of a 2 stacked 1u boards as that caused a lot of inneficiencies with the case and also the corners are kind of cooked (this also means i can have a bigger battery on the top) and following the designs for the ones on the bottom, this should all fit inside a caserather nicely. i also plan on making versions that have rotary encoders, oleds, and yea. some other stuff that i found would be to make everything from a flex pcb as this would make things significantly easier to put together in a case.. i am also thinking about steering away from pogo pins and just using magnets with conductive epoxy for the connections as this would save a TON of money and yea. i think that this is feasable and i was looking at displays and found this https://www.buydisplay.com/square-white-0-96-inch-96x96-oled-display-screen-ssd1317. i'll start cadding a new version tmrw but oh well this is good for a v1. 
+
+![image](assets/keybytes.jpg)
 
 https://www.amazon.com/HARFINGTON-Stainless-Cylindrical-Furniture-Installation/dp/B0F6D1P67B
 
