@@ -24,21 +24,11 @@ since theres no switch or keycap on a spacer the top was just open and you could
 
 i made the cases match the flex so the magnets sit flush with the walls, which means the 0.75u case is 13.91mm wide and the 0.5u is 8.78mm. thats a bit less than a real 0.75u (14.29mm) and 0.5u (9.53mm) bc the flexes were shrunk using a 20.55mm pitch instead of 19.05mm. doesnt matter for a single row but i need to look at it before stacking rows around a spacer
 
-# 11/23/2026 2 pm - printed cases and onshape stuff
+# 11/29/2026 2 pm - onshape stuff
 
-_Time spent: 5h_
+_Time spent: 4h_
 
-the new cases came off the printer!! these are the 19.05mm ones with the 2x2 magnets in the walls. one of them has a flex keybit dropped in (you can see the copper on the bottom) and the other 3 are empty so you can see the mill-max and switch holes in the floor
-
-![image](assets/journal/v2/case_prints_flex.jpg)
-
-and the best part, 3 of them stacked in a 50% stagger and they just hold on by the magnets. no glue on the outside, nothing, they just snap together
-
-![image](assets/journal/v2/case_prints_stagger.jpg)
-
-![image](assets/journal/v2/case_prints_stagger_2.jpg)
-
-then i went back into onshape to make the flex actually stay inside the case. i rebuilt the cases on top of my own v2 case (in the original keybit and keyword docs, not the v2 one) so theres one case for both the plain and the hall keybit and one for the keyword. first i added snap ledges at the top of the front and back walls so the mx clips have something to grab onto like a normal plate (14mm between them, 1.2mm thick so they dont hit the magnet bores)
+i went back into onshape to make the flex actually stay inside the case. i rebuilt the cases on top of my own v2 case (in the original keybit and keyword docs, not the v2 one) so theres one case for both the plain and the hall keybit and one for the keyword. first i added snap ledges at the top of the front and back walls so the mx clips have something to grab onto like a normal plate (14mm between them, 1.2mm thick so they dont hit the magnet bores)
 
 ![image](assets/journal/v2/onshape_case_ledge_sketch.png)
 
@@ -102,6 +92,20 @@ the mill-max sockets have 0 stock at jlc and lcsc so they have to be a pre-order
 it would be ~$9.49 if i get the sockets from digikey and solder them myself. most of that is fixed stuff (setup, fixture, the epoxy kit) so at like 1000 keys it would be closer to $5 and at 10k keys around $3.50
 
 i also looked for a battery for the keyword but nothing off the shelf fits the lid rn since the pogo pins go through half of it. closest is a 350812 (~15mAh) which is 0.5mm too wide so the lid has to grow a bit. the charger is set to 20mA (15k on iset) which is fine for a cell that small
+
+# 11/23/2026 2 pm - printed cases
+
+_Time spent: 1h_
+
+the new cases came off the printer!! these are the 19.05mm ones with the 2x2 magnets in the walls. one of them has a flex keybit dropped in (you can see the copper on the bottom) and the other 3 are empty so you can see the mill-max and switch holes in the floor
+
+![image](assets/journal/v2/case_prints_flex.jpg)
+
+and the best part, 3 of them stacked in a 50% stagger and they just hold on by the magnets. no glue on the outside, nothing, they just snap together
+
+![image](assets/journal/v2/case_prints_stagger.jpg)
+
+![image](assets/journal/v2/case_prints_stagger_2.jpg)
 
 # Actual CAD and printing stuff
 
