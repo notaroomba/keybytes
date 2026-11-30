@@ -109,6 +109,8 @@ and the best part, 3 of them stacked in a 50% stagger and they just hold on by t
 
 # Actual CAD and printing stuff
 
+_Time spent: 3h_
+
 So I've bene on and off with tihs project recently due to midterns adn stuff but I recently made a case in onshape by "emulating" the flex pcb as sheet metal in order to bend it and yea.
 
 ![alt text](assets/journal/v2/case-print-3.png)
@@ -134,6 +136,8 @@ since the magnets are 2mm now i made all the magnet pads bigger (1.0 -> 1.6mm) o
 bigger pads meant the A bus (the side power line) was going straight through the B pads so i had to reroute all the flaps. i fixed the keybit and keyword myself and then copied the keybit flap routing over to the hall keybit since the flaps are the same. there were 2 tiny gaps in my routing (a track piece got deleted on the north and east flaps) that i caught when copying it over
 
 # 11/12/2026 - finishing the keyword, cleanup and how much this all costs
+
+_Time spent: 10h_
 
 ok so most of today was finishing routing the keyword. the usb lines were crossed bc the ch592 has d+ on pin 12 and d- on pin 13 but the usblc6 had them the other way around, so d+ had to loop all the way around the d- via on the back which was ugly. instead i just swapped the 2 channels of the usblc6 in the schematic (it doesnt care which one is which) and then on the connector side i ran the d+ tie under the usblc6 between its pad rows so no extra vias. i was worried it would mess up signal integrity but its only full speed usb (12 Mbit/s) and the whole loop is like under 10mm so it literally doesnt matter lol
 
@@ -241,6 +245,8 @@ so next rev needs rounded corners, parts pulled back onto the stiffeners and a c
 
 # 11/11/2026 - keyword v2, cases and spacers
 
+_Time spent: 9h_
+
 i restarted the keyword from scratch as a copy of the hall keybit, so its the same cross shaped flex with the ch592f just with usb-c and a battery charger instead of the switch. i also cut off the south flap since there was nothing on it so the usb-c sits on a flat south edge now.
 
 then i placed and routed the whole thing. the charger, ldo and battery pads went on the back next to the usb-c and i routed the flaps the same way as the hall keybit since they are in the exact same spots. i also added the 5.1k pulldowns on cc1 and cc2 (otherwise a usb-c charger wont even give it power) and put the led on the power path so it actually lights up on battery. i also had claude try routing a copy overnight but mine came out better so i deleted that one lol
@@ -273,6 +279,8 @@ i also messed around with modules that chain together with the hall sensor like 
 
 # 11/09/2026 - tmag3001 and pcbway vs jlc
 
+_Time spent: 6h_
+
 i dropped the rotary encoder keybit bc every small smd encoder still needs locating holes, and moved the hall keybit from the hal9303 to the tmag3001 (C31115089) which is a tiny 3 axis i2c hall sensor. since it reads all 3 axes one hall board can be a key, a knob or a joystick depending on the case which is sick. then i rerouted the middle of the hall keybit around it, its a 0.5mm wcsp so it sits right under the switch with its cap and the 4.7k i2c pull ups next to it.
 
 ![image](assets/journal/v2/keybit_hall_render_top.png)
@@ -292,6 +300,8 @@ then i went through both boards before ordering. both are on the ch592f wqfn-28 
 ![image](assets/journal/v2/keybit_v2_layout.png)
 
 # 11/05/2026 - keybit v2 flex
+
+_Time spent: 10h_
 
 ok so first i made the keybit cheaper by swapping the fets, the SSM3K56ACT n-fets for PNM3FD20V1E and the RV2C014BCT2CL p-fets for CJBA3139K, which saves like $1.45 per key bc there are 24 of them on every keybit
 
@@ -333,6 +343,8 @@ i also tried making encoder, oled and fingerprint keybits but i deleted them for
 
 # 11/04/2026 - routing the keybit flex
 
+_Time spent: 6h_
+
 ok so today i finished routing the whole new keybit. its a cross shaped flex with the CH592F in the middle and a flap on each side that folds up into the case, and each flap has 6 magnet pads going N S N S N S plus its own little switch circuit. i routed the north flap first, then copied it to the other 3 sides and relinked the copies to their own parts in the schematic (south, east and west) so every side has its own nets.
 
 ![image](assets/journal/v2/keybit_v2_full_routing.png)
@@ -348,6 +360,8 @@ all the transistors are DFN1006 (1x0.6mm) which is TINY but its the only way all
 i also had to move a bunch of traces away from the folds since anything running along a bend will crack, and i switched the board to jlc's flex rules (1/3 oz copper, 0.025mm polyimide) so drc checks against what they can actually make.
 
 # 11/03/2026 12:00 pm - more features to add
+
+_Time spent: 5h_
 
 KH-1608-H08 chip antenna
 
