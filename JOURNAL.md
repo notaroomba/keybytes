@@ -8,7 +8,7 @@ _Time spent: 1h_
 
 the spacers needed cases too so i made them in onshape the same way as the keybit case, all with sketches and extrudes in the keybit doc. theres one for each size (1u, 0.75u and 0.5u). same 10.4mm height, same 1.775mm walls and the magnet bores are at the same height as on the keybit case so they line up with whatever is next to them
 
-since a spacer is just a bare flex with nothing on the bottom, the floor is higher than on the keybit case (3.95mm instead of 2.75mm) so the flex sits flat on it and the pads still end up at the bore height. theres a 1.5mm peg in the middle that goes into the hole in the flex so it cant slide around, and the same ledges at the top of the front and back walls to keep the flaps in
+since a spacer is just a bare flex with nothing on the bottom, the floor is higher than on the keybit case (3.95mm instead of 2.75mm) so the flex sits flat on it and the pads still end up at the bore height. theres a 1.5mm peg in the middle that goes into the hole in the flex so it cant slide around
 
 ![image](assets/journal/v2/onshape_spacer_case_1u.png)
 
@@ -17,6 +17,10 @@ the 0.75u and 0.5u ones are the same thing just narrower. the long sides always 
 ![image](assets/journal/v2/onshape_spacer_case_075u.png)
 
 ![image](assets/journal/v2/onshape_spacer_case_05u.png)
+
+since theres no switch or keycap on a spacer the top was just open and you could see the bare flex, so i added a lid. its a flat 1mm cap that presses into a step i cut around the inside of the rim, so it sits flush with the top of the case and you can still pop it off to get the flex out
+
+![image](assets/journal/v2/onshape_spacer_case_lid.png)
 
 i made the cases match the flex so the magnets sit flush with the walls, which means the 0.75u case is 13.91mm wide and the 0.5u is 8.78mm. thats a bit less than a real 0.75u (14.29mm) and 0.5u (9.53mm) bc the flexes were shrunk using a 20.55mm pitch instead of 19.05mm. doesnt matter for a single row but i need to look at it before stacking rows around a spacer
 
