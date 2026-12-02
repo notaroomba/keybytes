@@ -1,4 +1,4 @@
-# KiKit layout plugin: 8 x 4, the 8x3 order plus a top row of spacers, 3x 1u, 3x 0.75u, 2x 0.5u (230.0 mm board area, JLC rails make it 240).
+# KiKit layout plugin: 8 x 4, the 8x3 order plus a top row of spacers, 4x 1u, 4x 0.5u (230.0 mm board area, JLC rails make it 240).
 # Keyword sits at the left end of the bottom row so its USB-C faces out.
 from kikit.plugin import LayoutPlugin, TabsPlugin
 from kikit.units import mm
@@ -10,8 +10,8 @@ H, P, KW = "src/keybit-hall.kicad_pcb", "src/keybit/keybit.kicad_pcb", "src/keyw
 N_COLS, N_ROWS, N_SPACERS, N_HALL = 8, 3, 0, 2   # spacer row on top + 21 plain + 2 hall + 1 keyword
 S = "src/spacer/spacer-1u.kicad_pcb"
 S75, S50 = "src/spacer/spacer-0.75u.kicad_pcb", "src/spacer/spacer-0.5u.kicad_pcb"
-SPACER_ROW = [S] * 3 + [S75] * 3 + [S50] * 2   # one per column, centred on it so each gets a tab to the keybit below
-CELL_W = {S75: 5.1375 * mm, S50: 10.275 * mm}   # how much narrower than a 25.05 mm cell
+SPACER_ROW = [S] * 4 + [S50] * 4   # one per column, centred on it so each gets a tab to the keybit below (0.75u left out until it is on the 19.05 pitch)
+CELL_W = {S75: 5.1375 * mm, S50: 9.525 * mm}   # how much narrower than a 25.05 mm cell (0.5u is on the 19.05 pitch, 0.75u still on 20.55)
 # top row(s) start with the spacers, bottom row = keyword (USB-C at the bottom edge) + hall, rest plain
 _cells = [S] * N_SPACERS + [P] * (N_COLS * (N_ROWS - 1) - N_SPACERS)
 ROWS = [SPACER_ROW] + [_cells[i:i + N_COLS] for i in range(0, len(_cells), N_COLS)] + [[KW] + [H] * N_HALL + [P] * (N_COLS - 1 - N_HALL)]
