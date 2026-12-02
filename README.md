@@ -39,6 +39,12 @@ A truly modular keyboard with rearrangeable keys, magnetic cases and Bluetooth!
   <i>(v2 preview)</i>
 </p>
 
+<p align="center">
+  <img src="assets/journal/v2/keybit_v2_exploded.png" alt="Keybit v2 exploded view" width="400"/>
+  <br>
+  <i>(v2 exploded view)</i>
+</p>
+
 ## Video Demo
 
 https://github.com/user-attachments/assets/19bec26d-6e01-4ee0-906e-7e69bace2f9c
